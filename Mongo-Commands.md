@@ -9,3 +9,6 @@
 
 Change Active
 `db.users.update({'_id':''}, {$set: {'profile.active': false}})`
+
+Pull From Team
+`db.team{1/2}.update({'_id':'id in collection'}, {$pull: {'team': {'_id': 'ID OF PLAYER'}}} );`
