@@ -1,0 +1,11 @@
+To add X amount of players:
+ - Stop meteor, run `meteor reset` to clear current database (Maybe make sure you are on a clean branch, to just to `git stash` to undo step below, but still have users in the DB)
+ - Go to `.meteor/packages`
+ - add `accounts-password` to the bottom
+ - Go to `server/server.js`
+ - Uncomment the top if statement
+ - Change the amount that it creates (if you want) 
+ - Go to `server/accounts.js` comment out whole file
+ - run meteor
+ - Once server is running, stop meteor
+ - undo steps above (Maybe use `git stash`)
